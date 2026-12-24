@@ -1,0 +1,67 @@
+{
+  "tolerance": 1e-12,
+  "all_passed": true,
+  "max_error_across_all_identities": 1.3322676295501878e-15,
+  "checks": {
+    "T1_role_swaps_and_sign_flip": {
+      "max_rel_err": 8.881784197001252e-16,
+      "passed": true,
+      "note": "5-role MSEs, 2*sigP2 contrast, +sigP2/3 undiluted swap inflation, 3-branch sign-flip boundary"
+    },
+    "T1b_gaussian_MAE_and_lognormal_MARE": {
+      "max_rel_err": 1.3322676295501878e-15,
+      "passed": true,
+      "note": "Gaussian MAE, target shrinkage, exact-moment Log-Normal 1-src & 2-src MARE vs split quad, cross-site bias"
+    },
+    "T2_balanced_rotation_affine_and_R1_R2": {
+      "max_rel_err": 2.6460131669318527e-16,
+      "passed": true,
+      "note": "M2_g = (3/4)M1_g + (1/2)h_bar - (3/4)a_bar and R1=R2 at kappa=1.5"
+    },
+    "T3a_infinite_R_vacuity_and_bias": {
+      "max_rel_err": 1.7053462226875404e-16,
+      "passed": true,
+      "note": "Heteroscedastic+biased Delta_inf identity, Cov(kappa,u) decomposition, exact exp(-2*eta) via dblquad"
+    },
+    "T3b_finite_R_and_R1_exact": {
+      "max_rel_err": 5.072503734040444e-16,
+      "passed": true,
+      "note": "Finite-R quadratic form, exact mean/var, R=1 closed-form vs Imhof (<1e-12)"
+    },
+    "T3c_L1_exact_gap_density": {
+      "max_rel_err": 1.1102230246251565e-16,
+      "passed": true,
+      "note": "Exact L1 gain PDF normalization, mean (2-sqrt(3))/sqrt(pi)*sigma, survival vs 2D gap integral"
+    },
+    "T4_stereology_Gtheory_spatial_kappa": {
+      "max_rel_err": 9.251858538542972e-16,
+      "passed": true,
+      "note": "G2-G1 identity, FPC A-invariance, 2D exponential window integral 1<kappa<2"
+    },
+    "T5_identifiability_BLUP_and_counterexamples": {
+      "max_rel_err": 1.1102230246251565e-15,
+      "passed": true,
+      "note": "BLUP=G1*G2*D_same, golden-ratio peak, Schur decomposition, both redundancy/necessity counterexamples"
+    }
+  },
+  "phase_diagram_rows": 214,
+  "block_counts": {
+    "finite_R_and_MARE": 108,
+    "analytic_core": 99,
+    "empirical_cohorts_calibration": 7
+  },
+  "key_constants": {
+    "golden_icc": 0.6180339887498949,
+    "golden_blup_max": 0.09016994374947451,
+    "R1_high_noise_kappa2_indep": 0.5295524164723471,
+    "R1_high_noise_kappa2_nested": 0.5393425620670707,
+    "spatial_2d_exp_kappa_z0p5": 1.0752560825744755,
+    "spatial_2d_exp_kappa_z2p0": 1.2808099604145835,
+    "spatial_2d_exp_kappa_z10p0": 1.7749675890765335
+  },
+  "runtime_sec": {
+    "verify": 0.041,
+    "simulate": 9.79,
+    "total": 9.831
+  }
+}

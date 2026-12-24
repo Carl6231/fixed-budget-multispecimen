@@ -1,0 +1,56 @@
+{
+  "tolerance": 1e-12,
+  "all_passed": true,
+  "max_error_across_all_identities": 6.661338147750939e-16,
+  "checks": {
+    "TB1_general_kappa_moments_and_laplace": {
+      "max_rel_err": 6.661338147750939e-16,
+      "passed": true,
+      "note": "Exact B_kappa/A_kappa conditional var, crossover root t_*, CPTAC R_sigma=158/3-40r^2, exact Laplace transform & kappa=1.5,r=1 boundary (t_b=+inf)",
+      "details": {
+        "t_star": 0.2760298047981434,
+        "t_star_sq": 0.07619245313690114,
+        "O_1_over_R_coeff_exact": 0.11219472291579789,
+        "O_1_over_R_coeff_imhof_R5000": 0.11218741084229045,
+        "kappa1p5_r1_ts": 1.2,
+        "kappa1p5_r1_K_ts": -0.15005229622516914
+      }
+    },
+    "TB2_shared_partition_n3_counterexample": {
+      "max_rel_err": 5.551115123125783e-17,
+      "passed": true,
+      "note": "Exhaustive n=3 fixed-cohort enumeration: fc=1/9, Var=7/18 > 8/27, P(all)=13/18 > (8/9)^3"
+    },
+    "TB3_balanced_rotation_nonexch_counterexamples": {
+      "max_rel_err": 3.8228626385945127e-16,
+      "passed": true,
+      "note": "6-role balanced rotation formulas, conservation law, Counterexamples A, B, C (delta_2nd=0, role-pooled C_bar=0, role-specific I21=5s/144)"
+    },
+    "TB4_lopo_blup_exact_excess_risk": {
+      "max_rel_err": 2.1510571102112408e-16,
+      "passed": true,
+      "note": "Exact unconditional LOPO excess MSE (denom n-4), exact C1-C2 net-utility bias, n=8 LOPO > raw break-even",
+      "details": {
+        "oracle_M2": 1.6666666666666665,
+        "raw_R2": 2.0,
+        "lopo_n8": 2.1726190476190474,
+        "lopo_n50": 1.7091836734693877
+      }
+    },
+    "TB5_price_wrong_s2_ustat_and_pooled_ratio": {
+      "max_rel_err": 4.4036280307004746e-16,
+      "passed": true,
+      "note": "price_wrong_s2 == 0.5*Cov_hat(X,Z), exact naive-t ratio R (3p vs s+w), exact boot self-pair bias (1-1/n), pooled kappa identity"
+    }
+  },
+  "outputs": {
+    "shared_partition_vs_indep_rows": 168,
+    "ci_coverage_sim_rows": 240
+  },
+  "runtime_sec": {
+    "verify": 0.13,
+    "shared_partitions": 36.48,
+    "ci_coverage": 128.136,
+    "total": 164.746
+  }
+}
